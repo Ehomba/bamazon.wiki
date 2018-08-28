@@ -1,1 +1,1 @@
-Welcome to the bamazon wiki!![none](https://ibb.co/gvWShp)
+Welcome to the bamazon wiki!
